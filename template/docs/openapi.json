@@ -1,0 +1,11 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Inventory API",
+    "version": "1.0.0",
+    "description": "OpenAPI placeholder. En instalación real se genera automáticamente con Scribe: `php artisan scribe:generate`."
+  },
+  "paths": {}
+}
+
+
